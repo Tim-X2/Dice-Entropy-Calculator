@@ -11,7 +11,7 @@ Handles invalid input (invalid characters, numbers out of range, empty input) wi
 
 What size of die are you using?
  > D6
-How many throws per test will you perform?
+How many throws per condition will you perform?
  > 6
 
 - - Create condition names - -
