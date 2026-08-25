@@ -125,7 +125,7 @@ def calculateEntropy(data):
 def initialise():
     print("- - - - - DICE ANALYST - - - - -\n")
     Heap.diceMax = int(robustInput("What size of die are you using?\n > D", type=int, minimum=2))
-    Heap.throwsPerTest = int(robustInput("How many throws per test will you perform?\n > ", type=int, minimum=2))
+    Heap.throwsPerTest = int(robustInput("How many throws per condition will you perform?\n > ", type=int, minimum=2))
 
     Heap.perfectEntropy = math.log2(abs(1/Heap.diceMax)) * -1
 
