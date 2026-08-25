@@ -1,7 +1,7 @@
 # Dice-Entropy-Calculator
 Calculates entropy of dice (in bits) based on recorded throws across various, user-specified conditions. Type of dice and throws per condition are configurable. Displays mean average, mode, median, and range. Compares optimum entropy of given die to calculated entropy based on input, along with percentage randomness.
 
-Check the fairness of your dice or RNG! Ensure your cold wallet seeds are secure and truly random!
+Check the fairness of your dice or RNG! Ensure your cold wallet seeds are secure and truly random! Compare the randomness of dice on different surfaces!
 
 ## Example Ouput
 ```
