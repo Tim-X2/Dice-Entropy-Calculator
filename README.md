@@ -3,6 +3,8 @@ Calculates entropy of dice (in bits) based on recorded throws across various, us
 
 Check the fairness of your dice or RNG! Ensure your cold wallet seeds are secure and truly random! Compare the randomness of dice on different surfaces!
 
+Handles invalid input (invalid characters, numbers out of range, empty input) without crashing.
+
 ## Example Ouput
 ```
 - - - - - DICE ANALYST - - - - -
